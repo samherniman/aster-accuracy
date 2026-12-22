@@ -1,10 +1,17 @@
 ﻿image,predicted,truth
-Aarhus.11-04-2025(10)_crop_625.webp' ',625,713
-Aarhus.11-04-2025(11)_crop_829.webp' ',829,888
-Aarhus.11-04-2025(12)_crop_887.webp' ',887,1010
-Calgary.14-04-2025(10)_crop_678.webp' ,678,706
-IMG_6652_crop_791.webp ,791,824
-IMG_6660_crop_347.webp ,347,371
-Vancouver.14-04-2025(3)_crop_490.webp' ',490,500
-Vancouver.14-04-2025(12)_crop_893.webp' ',893,969
-Winnipeg.14-04-2025(16)_crop_354.webp',354,375
+IMG_6652.png:,875.8,824
+IMG_6660.png:,331.7,376
+IMG_6645.png:,713.6,657
+IMG_6657.png:,855.1,862
+IMG_6669.png:,879,840
+IMG_6678.png:,266.6,211
+IMG_6650.png:,984.1,1005
+IMG_6654.png:,748.3,780
+IMG_6675.png:,895,850
+IMG_6655.png:,941.5,931
+IMG_6641.png:,387.8,300
+IMG_6667.png:,739.5,736
+IMG_6674.png:,861.2,727
+IMG_6643.png:,866.8,808
+IMG_6644.png:,926.2,875
+IMG_6670.png:,716.1,711
